@@ -104,7 +104,7 @@ http://<your-ip>>:9000/
 
 ### Start Data Download Bot
 
-Running the app.py starts the automated PDF download and processing job, if not done manually already.
+Running the app.py starts the automated PDF download and processing job(main.py), if not done manually already.
 
 **Endpoint**
 
